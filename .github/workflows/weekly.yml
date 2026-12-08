@@ -24,11 +24,13 @@ jobs:
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           MAIL_FROM: ${{ secrets.MAIL_FROM }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
-      - name: Save state and workbook
+            - name: Save state and workbook
         if: always()
         run: |
+          mkdir -p data output
+          touch output/.gitkeep
           git config user.name "lead-bot"
           git config user.email "lead-bot@users.noreply.github.com"
-          git add data output
+          git add -A data output
           git commit -m "Weekly refresh $(date -u +%F)" || echo "nothing to commit"
           git push || true
