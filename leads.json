@@ -1,5 +1,5 @@
 {
- "as_at": "2026-12-14",
+ "as_at": "2026-12-21",
  "agencies": [
   {
    "name": "Tradeway Promotions",
@@ -353,20 +353,6 @@
    "priority": "Low",
    "source": "l2b.co.za/tenders/provision-of-a-cold-disaster-recovery-as-a-service-draas/1159173",
    "notes": "Publication date and issuer are behind the paywall."
-  },
-  {
-   "entity": "Information Regulator",
-   "reference": "RFQ-43-2026/27",
-   "scope": "170 Veeam Data Cloud licences for Microsoft 365 and Entra ID, 12 months from 1 Feb 2027. Requires isolated backup copies, SA data residency, daily backups, an authorised Veeam partner certificate, 3 reference letters and the bidder's own Information Officer registration.",
-   "location": "Gauteng: Woodmead, Johannesburg",
-   "briefing": "None",
-   "closing": "2026-11-16",
-   "status": "Closed; award/renewal watch",
-   "contact": "SCM: Milton Gasa, 010 023 5200, scm@inforegulator.org.za",
-   "fit": "M365 backup and restore",
-   "priority": "Medium",
-   "source": "inforegulator.org.za/wp-content/uploads/2026/11/RFQ-Specification-Veeam-Data-Cloud-Licences-Copy.pdf",
-   "notes": "Useful template of what public buyers demand from backup partners."
   },
   {
    "entity": "National Treasury",
