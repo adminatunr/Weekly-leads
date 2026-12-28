@@ -1,5 +1,5 @@
 {
- "as_at": "2026-12-21",
+ "as_at": "2026-12-28",
  "agencies": [
   {
    "name": "Tradeway Promotions",
@@ -353,34 +353,6 @@
    "priority": "Low",
    "source": "l2b.co.za/tenders/provision-of-a-cold-disaster-recovery-as-a-service-draas/1159173",
    "notes": "Publication date and issuer are behind the paywall."
-  },
-  {
-   "entity": "National Treasury",
-   "reference": "Reference not captured",
-   "scope": "Enterprise backup and recovery solution, supply, install and support, 5 years.",
-   "location": "Gauteng: Pretoria",
-   "briefing": "Not captured",
-   "closing": "2026-11-27",
-   "status": "Closed; award watch",
-   "contact": "See tender document",
-   "fit": "Data backup and restore",
-   "priority": "Medium",
-   "source": "getvuza.com/tenders/C58FABDC",
-   "notes": "Large, multi-year; watch for award and subcontract roles."
-  },
-  {
-   "entity": "Mine Health and Safety Council",
-   "reference": "RFQ2216e",
-   "scope": "ICT disaster recovery solution, 12 months (est. R1.5m).",
-   "location": "Gauteng: Rivonia, Sandton",
-   "briefing": "Not captured",
-   "closing": "2026-11-25",
-   "status": "Closed; award watch",
-   "contact": "SCM Department (see tender document)",
-   "fit": "DR and backup",
-   "priority": "Low",
-   "source": "getvuza.com/tenders/6E4FACFC",
-   "notes": "Published 20 Nov 2026; very short RFQ window."
   }
  ],
  "accounts": [
